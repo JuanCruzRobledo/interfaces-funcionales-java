@@ -1,4 +1,4 @@
 @FunctionalInterface
-public interface Addler {
+public interface Adder {
     int add(int a, int b);
 }
